@@ -7,7 +7,9 @@ export class WhatsappClientFactory {
   create(): Client {
     return new Client({
       authStrategy: new LocalAuth({
-        clientId: 'omer-bot-v3',
+        // Legacy session id kept as the default so the existing WhatsApp
+        // login survives the GoyishBot rename; override via env if needed.
+        clientId: process.env.WHATSAPP_CLIENT_ID || 'omer-bot-v3',
         dataPath: CONFIG.PATHS.AUTH_DIR,
       }),
       authTimeoutMs: 0,
