@@ -1,8 +1,8 @@
 {
-  "name": "omer-bot",
+  "name": "goyish-bot",
   "version": "0.0.1",
-  "description": "",
-  "author": "",
+  "description": "GoyishBot — automated WhatsApp distribution service with dynamic, halachically-aware scheduling (NestJS, whatsapp-web.js, Hebcal).",
+  "author": "Meni Levi",
   "private": true,
   "license": "UNLICENSED",
   "engines": {
